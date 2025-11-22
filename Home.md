@@ -1,3 +1,3 @@
 # Welcome to the liga-justicia wiki!
 
-Para mayor información [Escribame aqui](Contacto)
+Para mayor información [Escribame aqui](Contact)
